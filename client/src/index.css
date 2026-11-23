@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+.brand-name {
+  font-family: "Lucida Sans Unicode", "Lucida Grande", sans-serif;
+}
+
+html[data-theme='light'] {
+  color-scheme: light;
+  background-color: #f5f0e6;
+}
+
+html[data-theme='light'] [class~="bg-[#f3f3f3]"],
+html[data-theme='light'] .min-h-screen[class~="bg-gray-50"] {
+  background-color: #f5f0e6;
+}
+
+html[data-theme='light'] .min-h-screen[class~="bg-gradient-to-br"],
+html[data-theme='light'] .min-h-screen[class~="bg-linear-to-br"] {
+  background-image: linear-gradient(to bottom right, #f5f0e6, #eee5d5);
+}
+
+html[data-theme='dark'] {
+  color-scheme: dark;
+  background-color: #111827;
+  color: #f3f4f6;
+}
+
+html[data-theme='dark'] [class~="bg-white"],
+html[data-theme='dark'] [class~="bg-gray-50"],
+html[data-theme='dark'] [class~="bg-[#f3f3f3]"] {
+  background-color: #1f2937;
+}
+
+html[data-theme='dark'] [class~="bg-gray-100"] {
+  background-color: #374151;
+}
+
+html[data-theme='dark'] [class~="bg-gray-200"] {
+  background-color: #4b5563;
+}
+
+html[data-theme='dark'] [class~="bg-emerald-50"],
+html[data-theme='dark'] [class~="bg-green-50"],
+html[data-theme='dark'] [class~="bg-teal-100"] {
+  background-color: #064e3b;
+}
+
+html[data-theme='dark'] [class~="bg-emerald-100"],
+html[data-theme='dark'] [class~="bg-green-100"] {
+  background-color: #065f46;
+}
+
+html[data-theme='dark'] [class~="bg-emerald-200"],
+html[data-theme='dark'] [class~="bg-green-200"] {
+  background-color: #047857;
+}
+
+html[data-theme='dark'] [class~="bg-red-50"] {
+  background-color: #450a0a;
+}
+
+html[data-theme='dark'] [class~="bg-yellow-100"] {
+  background-color: #713f12;
+}
+
+html[data-theme='dark'] [class~="bg-gradient-to-br"],
+html[data-theme='dark'] [class~="bg-linear-to-br"] {
+  background-image: linear-gradient(to bottom right, #111827, #1f2937);
+}
+
+html[data-theme='dark'] [class~="text-gray-900"],
+html[data-theme='dark'] [class~="text-gray-800"] {
+  color: #f9fafb;
+}
+
+html[data-theme='dark'] [class~="text-gray-700"],
+html[data-theme='dark'] [class~="text-gray-600"] {
+  color: #d1d5db;
+}
+
+html[data-theme='dark'] [class~="text-gray-500"],
+html[data-theme='dark'] [class~="text-gray-400"] {
+  color: #9ca3af;
+}
+
+html[data-theme='dark'] [class~="text-emerald-700"],
+html[data-theme='dark'] [class~="text-green-700"] {
+  color: #6ee7b7;
+}
+
+html[data-theme='dark'] [class~="text-emerald-600"],
+html[data-theme='dark'] [class~="text-green-600"] {
+  color: #34d399;
+}
+
+html[data-theme='dark'] [class~="text-red-700"] {
+  color: #fca5a5;
+}
+
+html[data-theme='dark'] [class~="text-yellow-700"] {
+  color: #fde68a;
+}
+
+html[data-theme='dark'] [class~="border-gray-100"],
+html[data-theme='dark'] [class~="border-gray-200"],
+html[data-theme='dark'] [class~="border-gray-300"] {
+  border-color: #4b5563;
+}
+
+html[data-theme='dark'] [class~="border-emerald-200"],
+html[data-theme='dark'] [class~="border-green-200"] {
+  border-color: #047857;
+}
+
+html[data-theme='dark'] [class~="border-red-200"] {
+  border-color: #7f1d1d;
+}
