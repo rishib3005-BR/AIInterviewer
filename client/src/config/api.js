@@ -1,1 +1,1 @@
-export const ServerUrl = import.meta.env.VITE_SERVER_URL || "http://localhost:5000";
+export const ServerUrl = import.meta.env.VITE_SERVER_URL || "https://aiinterviewer-7qle.onrender.com";
