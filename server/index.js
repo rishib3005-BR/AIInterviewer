@@ -13,7 +13,7 @@ import paymentRouter from "./routes/payment.route.js";
 const app = express();
 const allowedOrigins = [
     process.env.CLIENT_URL,
-    "https://aiinterviewer-1client.onrender.com3",
+    "https://aiinterviewer-1client.onrender.com",
     "http://127.0.0.1:5173",
 ].filter(Boolean);
 
